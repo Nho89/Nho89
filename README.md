@@ -1,11 +1,11 @@
 # ¡Hola! Soy Nhoeli Salazar 👋
-### Full Stack Developer & AI Enthusiast
+### Full Stack Developer & AI Engineer
 
 ¡Bienvenid@ a mi perfil! 
 
 Soy **Desarrolladora Web y Técnico de Sistemas de Telecomunicaciones**, combinando mi experiencia en entornos críticos con una nueva pasión por la **Inteligencia Artificial**.
 
-Recientemente he finalizado el **Bootcamp de IA en Factoría F5**, donde he profundizado en Machine Learning, Python y análisis de datos. Mi objetivo es aplicar estas nuevas habilidades para construir soluciones innovadoras y eficientes.
+Realicé el **Bootcamp de IA en Factoría F5**, donde he profundizado en Machine Learning, Python y análisis de datos. Mi objetivo es aplicar estas nuevas habilidades para construir soluciones innovadoras y eficientes.
 
 *I'm passionate about learning new technologies and solving complex problems.*
 
@@ -73,7 +73,7 @@ Aquí puedes ver algunos de los proyectos en los que he trabajado recientemente:
 
 ### 🏆 Logros y Certificaciones (Achievements)
 
-* **Finalista en Hackatón SafeSoul (2024)**
+* **Ganadores España en Hackaton EuroGenAi (2026)**
 * **AWS Certified Cloud Practitioner**
 * **Microsoft Certified: Azure AI Fundamentals (AI-900)**
 
